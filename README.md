@@ -8,3 +8,5 @@ Proyectos y prácticas de Inteligencia Artificial, Aprendizaje Automático, aná
 - **`aprendizaje-automatico/`**: Modelos de *Machine Learning*, preparación de datos y métricas.
 - **`modelos-ia/`**: Entrenamiento, ajuste y aplicación de modelos de IA.
 - **`big-data-y-bbdd/`**: Tratamiento, análisis y visualización de datos, estructuración y bases de datos.
+
+![Curva de evolución del MSE](programacion-ia/curva_mse.png)
