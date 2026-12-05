@@ -1,2 +1,10 @@
-# ia-big-data-projects
-Proyectos de Inteligencia Artificial, Machine Learning, Deep Learning, análisis de datos y arquitecturas/bases de datos Big Data
+# AI & Big Data Projects
+
+Proyectos y prácticas de Inteligencia Artificial, Aprendizaje Automático, análisis de datos y bases de datos/Big Data.
+
+## Áreas del repositorio
+
+- **`programacion-ia/`**: Fundamentos en Python, cálculo matricial con NumPy y redes neuronales desde cero.
+- **`aprendizaje-automatico/`**: Modelos de *Machine Learning*, preparación de datos y métricas.
+- **`modelos-ia/`**: Entrenamiento, ajuste y aplicación de modelos de IA.
+- **`big-data-y-bbdd/`**: Tratamiento, análisis y visualización de datos, estructuración y bases de datos.
